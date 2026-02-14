@@ -1,0 +1,2 @@
+# Run daily at 2 AM
+0 2 * * * /home/user/Bash_Log_Rotation_Project/log_rotate.sh >> /home/user/Bash_Log_Rotation_Project/cron.log 2>&1
